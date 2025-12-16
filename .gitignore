@@ -1,0 +1,58 @@
+# Archivos sensibles y de configuración
+database.php
+stripe/payment.php
+config.php
+.env
+.env.local
+
+# Archivos de backup
+*.bak
+*.old
+*~
+
+# Logs y depuración
+*.log
+logs/
+error_log
+debug.log
+
+# Archivos temporales
+tmp/
+temp/
+cache/
+*.tmp
+*.swp
+*.swo
+
+# Dependencias
+vendor/
+composer.lock  # Opcional, si no quieres subir versiones exactas
+node_modules/
+
+# Archivos del IDE y editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*~
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+
+# Archivos de sesión y uploads temporales (si no se necesitan)
+# sessions/
+# uploads/  # Descomenta si quieres ignorar uploads
+
+# Archivos de base de datos
+*.sql  # Si no quieres subir dumps, pero componentes2.sql está incluido
+# componentes2.sql  # Descomenta si quieres ignorar
+
+# Archivos de documentación generados
+*.pdf
+*.docx
+
+# Otros
+.htaccess  # Si contiene configuración sensible
